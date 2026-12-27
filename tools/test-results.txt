@@ -1,0 +1,14 @@
+easy    bidder x1: average finish 1.9 of 8, wins 54%, auction stars won 0.1
+easy    bidder x1.1: average finish 2.8 of 8, wins 38%, auction stars won 0.3
+easy    bidder x1.3: average finish 4.1 of 8, wins 13%, auction stars won 0.4
+medium  bidder x1: average finish 4.0 of 8, wins 8%, auction stars won 0.1
+medium  bidder x1.1: average finish 3.3 of 8, wins 29%, auction stars won 0.1
+medium  bidder x1.3: average finish 4.0 of 8, wins 17%, auction stars won 0.2
+hard    bidder x1: average finish 2.9 of 8, wins 29%, auction stars won 0.0
+hard    bidder x1.1: average finish 2.8 of 8, wins 38%, auction stars won 0.1
+hard    bidder x1.3: average finish 4.9 of 8, wins 13%, auction stars won 0.3
+expert  bidder x1: average finish 3.0 of 8, wins 25%, auction stars won 0.0
+expert  bidder x1.1: average finish 2.7 of 8, wins 42%, auction stars won 0.1
+expert  bidder x1.3: average finish 5.3 of 8, wins 0%, auction stars won 0.5
+328 complete games. Computer squads below minimum spend: 0 of 2296
+ALL RULE CHECKS PASSED

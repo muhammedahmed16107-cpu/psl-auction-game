@@ -1,0 +1,207 @@
+Players in database: 180 (target 180)
+Duplicates: 0
+Incorrect franchise assignments: 0
+Working player photo files: 0/180
+Working owner photo files: 0/8
+Working logo files: 0/8
+Broken image files: 0
+Owner photos used more than once: 0
+Missing player photos (180):
+  Aamer Jamal
+  Aamir Yamin
+  Aaron Hardie
+  Abbas Afridi
+  Abdul Samad
+  Abdullah Shafique
+  Abrar Ahmed
+  Adam Milne
+  Adam Zampa
+  Adil Rashid
+  Agha Salman
+  Ahmed Daniyal
+  Ahmed Hussain
+  Ahsan Ali
+  Akeal Hosein
+  Akif Javed
+  Alex Hales
+  Ali Raza
+  Alzarri Joseph
+  Amad Butt
+  Andries Gous
+  Arafat Minhas
+  Arif Yaqoob
+  Arshad Iqbal
+  Ashton Turner
+  Asif Afridi
+  Asif Ali
+  Azam Khan
+  Azan Awais
+  Azmatullah Omarzai
+  Babar Azam
+  Ben McDermott
+  Bismillah Khan
+  Charith Asalanka
+  Chris Jordan
+  Corbin Bosch
+  Daniel Sams
+  Daryl Mitchell
+  David Miller
+  David Warner
+  David Willey
+  Devon Conway
+  Dewald Brevis
+  Dinesh Chandimal
+  Dunith Wellalage
+  Dushmantha Chameera
+  Faheem Ashraf
+  Faisal Akram
+  Fakhar Zaman
+  Fazalhaq Farooqi
+  Finn Allen
+  Ghazi Ghori
+  Haider Ali
+  Haris Rauf
+  Hasan Ali
+  Hasan Nawaz
+  Haseebullah Khan
+  Hassan Khan
+  Hunain Shah
+  Hussain Talat
+  Iftikhar Ahmed
+  Ihsanullah
+  Imad Wasim
+  Imam-ul-Haq
+  Irfan Khan Niazi
+  Ish Sodhi
+  Jahandad Khan
+  Jake Fraser-McGurk
+  James Vince
+  Jason Roy
+  Jimmy Neesham
+  Johnson Charles
+  Jonny Bairstow
+  Josh Inglis
+  Josh Little
+  Kamindu Mendis
+  Kamran Ghulam
+  Kashif Ali
+  Khawaja Nafay
+  Khurram Shahzad
+  Khushdil Shah
+  Kusal Mendis
+  Kusal Perera
+  Kyle Mayers
+  Lance Morris
+  Laurie Evans
+  Liam Livingstone
+  Lockie Ferguson
+  Maaz Khan
+  Maaz Sadaqat
+  Maheesh Theekshana
+  Mark Chapman
+  Marnus Labuschagne
+  Matheesha Pathirana
+  Matt Henry
+  Matthew Short
+  Mehran Mumtaz
+  Michael Bracewell
+  Mir Hamza
+  Mitchell Marsh
+  Mitchell Owen
+  Moeen Ali
+  Mohammad Abbas
+  Mohammad Ali
+  Mohammad Amir
+  Mohammad Faiq
+  Mohammad Haris
+  Mohammad Hasnain
+  Mohammad Huraira
+  Mohammad Imran Randhawa
+  Mohammad Nabi
+  Mohammad Naeem
+  Mohammad Nawaz
+  Mohammad Rizwan
+  Mohammad Wasim Jr
+  Mubasir Khan
+  Muhammad Akhlaq
+  Mujeeb Ur Rahman
+  Musa Khan
+  Mustafizur Rahman
+  Nahid Rana
+  Naseem Shah
+  Noman Ali
+  Noor Ahmad
+  Omair Yousuf
+  Ottniel Baartman
+  Pathum Nissanka
+  Paul Stirling
+  Phil Salt
+  Qasim Akram
+  Quinton de Kock
+  Rahmanullah Gurbaz
+  Rashid Khan
+  Reeza Hendricks
+  Rilee Rossouw
+  Riley Meredith
+  Rishad Hossain
+  Rohail Nazir
+  Romario Shepherd
+  Saad Baig
+  Saad Masood
+  Sahibzada Farhan
+  Saim Ayub
+  Sajid Khan
+  Salman Irshad
+  Salman Mirza
+  Sam Billings
+  Sam Curran
+  Sam Harper
+  Sameer Minhas
+  Saud Shakeel
+  Shadab Khan
+  Shaheen Shah Afridi
+  Shahnawaz Dahani
+  Shahzaib Khan
+  Shamyl Hussain
+  Shan Masood
+  Sharjeel Khan
+  Sherfane Rutherford
+  Sikandar Raza
+  Sohaib Maqsood
+  Steve Smith
+  Sufiyan Muqeem
+  Tabraiz Shamsi
+  Tanzid Hasan
+  Tayyab Tahir
+  Tim David
+  Tim Seifert
+  Tom Curran
+  Tom Kohler-Cadmore
+  Tristan Stubbs
+  Ubaid Shah
+  Usama Mir
+  Usman Khan
+  Usman Tariq
+  Wanindu Hasaranga
+  Will Sutherland
+  Yasir Khan
+  Zahid Mahmood
+  Zaman Khan
+Missing owner photos (8):
+  Karachi Kings
+  Lahore Qalandars
+  Multan Sultans
+  Islamabad United
+  Peshawar Zalmi
+  Quetta Gladiators
+  Hyderabad Kingsmen
+  Rawalpindiz
+Missing logos (8):
+  Karachi Kings
+  Lahore Qalandars
+  Multan Sultans
+  Islamabad United
+  Peshawar Zalmi
+  Quetta Gladiators
+  Hyderabad Kingsmen
+  Rawalpindiz

@@ -1,0 +1,10 @@
+Save official logos here, for private testing, with these exact names (PNG):
+
+kk.png  Karachi Kings
+lq.png  Lahore Qalandars
+ms.png  Multan Sultans
+iu.png  Islamabad United
+pz.png  Peshawar Zalmi
+qg.png  Quetta Gladiators
+hk.png  Hyderabad Kingsmen
+rp.png  Rawalpindiz
